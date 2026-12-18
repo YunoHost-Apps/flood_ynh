@@ -7,7 +7,7 @@ name = "Flood"
 description.en = "Monitoring service for various torrent clients"
 description.fr = "Service de surveillance pour divers clients torrent"
 
-version = "4.18.1~ynh1"
+version = "4.19.0~ynh1"
 
 maintainers = ["Taker"]
 
@@ -45,10 +45,10 @@ ram.runtime = "100M"
 [resources]
         [resources.sources.main]
         rename = "flood-linux.deb"
-        arm64.url = "https://github.com/jesec/flood/releases/download/v4.18.1/flood-linux-arm64.deb"
-        arm64.sha256 = "65e9880358269b9b8e8b39c5a586c72610a22542106d6918be7ea193d5550acd"
-        amd64.url = "https://github.com/jesec/flood/releases/download/v4.18.1/flood-linux-x64.deb"
-        amd64.sha256 = "d879e599ede48b19e7c8aa275110b342eda7cee28c98777b7be72e4dd2b890ed"
+        arm64.url = "https://github.com/jesec/flood/releases/download/v4.19.0/flood-linux-arm64.deb"
+        arm64.sha256 = "abc7116bc7359261127c9c1fd0fc4cbc032637cc51b8e57f4a910c57cd39c0ae"
+        amd64.url = "https://github.com/jesec/flood/releases/download/v4.19.0/flood-linux-x64.deb"
+        amd64.sha256 = "e64f66d1dc9a9331b0e4257f3aba3d9ca1ca29cf3c7c71f77288dfe4513024d5"
 
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset.arm64 = "flood-linux-arm64.deb"
